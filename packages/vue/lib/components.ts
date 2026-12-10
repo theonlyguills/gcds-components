@@ -626,6 +626,7 @@ export const GcdsTable: StencilVueComponent<JSX.GcdsTable> = /*@__PURE__*/ defin
   'paginationSizeOptions',
   'filter',
   'filterValue',
+  'striped',
   'gcdsTableStateChange'
 ], [
   'gcdsTableStateChange'
